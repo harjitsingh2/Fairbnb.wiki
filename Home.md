@@ -1,8 +1,8 @@
-Welcome to the FairBnB wiki!
+Welcome to the Fairbnb wiki!
 
-FairBnb Live
+Fairbnb Live
 
-# FairBnB Design Documents
+# Fairbnb Design Documents
 
 * Feature List
 * Schema
