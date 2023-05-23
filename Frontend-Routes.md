@@ -4,19 +4,25 @@
   + `Splash`
 
 + `/login`
-  + `NewSession`
+  + `SessionNew`
 
 + `/signup`
-  + `NewUser
+  + `UserForm`
 
 + `/listings`
   + `ListingsIndex`
 
-+ `/listings/new`
-  + `ListingsForm`
++ `/listing/new`
+  + `ListingNew`
 
 + `/listings/:listingID`
   + `ListingShow`
 
 + `/listings/:listingID/edit`
-  + `ListingForm`
+  + `ListingEdit`
+
++ `/users/:userID`
+  + `UserShow`
+
++ `/users/:userID/edit`
+  + `UserEdit`
