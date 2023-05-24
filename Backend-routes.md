@@ -23,8 +23,8 @@
 ### `reservations`
 + `POST /api/reservations` - creates a new reservation
 + `GET /api/reservations/:id` - returns a specific reservation
-+ `PATCH /api/reservation/:id` - edits a specific reservation
-+ `DELETE /api/reservation:id` - deletes a specific reservation
++ `PATCH /api/reservations/:id` - edits a specific reservation
++ `DELETE /api/reservations/:id` - deletes a specific reservation
 
 ### `reviews`
 + `POST /api/reviews` - creates a new review
