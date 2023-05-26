@@ -43,7 +43,6 @@
 |id   |bigint   |not null, primary key   | 
 |listing_id   |integer   |not null, foreign key   |
 |guest_id   |integer   |not null, foreign key   |
-|host_id   |integer   |not null, foreign key   |
 |num_guests   |integer   |not null   |
 |total_price   |float   |not null   |
 |start_date   |datetime   |not null   |
@@ -58,6 +57,13 @@
 |id   |bigint   |not null, primary key   | 
 |listing_id   |integer   |not null, foreign key   |
 |reviewer_id   |integer   |not null, foreign key   |
-|review   |text   |not null   |
+|body   |text   |not null   |
+|rating   |integer   |not null   |
+|cleanliness   |integer   |not null   |
+|communication   |integer   |not null   |
+|check-in   |integer   |not null   |
+|accuracy   |integer   |not null   |
+|location   |integer   |not null   |
+|value   |integer   |not null   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
