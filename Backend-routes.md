@@ -1,5 +1,8 @@
 # Backend Routes
 
+## HTML
++ `GET /` - initial HTML server response 
+
 ## API Endpoints
 
 ### `users`
