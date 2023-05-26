@@ -24,6 +24,7 @@
 |zip_code   |integer   |not null  |
 |title   |string   |not null  |
 |description   |text   |not null  |
+|category   |text   |not null  |
 |amenities   |string   |not null  |
 |price   |float   |not null   |
 |num_bedrooms   |integer   |not null  |
