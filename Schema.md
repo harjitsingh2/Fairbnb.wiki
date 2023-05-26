@@ -17,9 +17,21 @@
 |column name   |data type   |details   |
 |---|---|---|
 |id   |bigint   |not null, primary key   | 
-|address   |string   |not null, unique   |
-|price   |decimal   |not null   |
+|address_line_1   |string   |not null   |
+|address_line_2   |string   |not null, default:""   |
+|city   |string   |not null  |
+|state   |string   |not null  |
+|zip_code   |integer   |not null  |
+|title   |string   |not null  |
+|description   |text   |not null  |
+|amenities   |string   |not null  |
+|price   |float   |not null   |
+|num_bedrooms   |integer   |not null  |
+|num_beds   |integer   |not null  |
+|num_bathrooms   |integer   |not null  |
 |availability   |date   |not null   |
+|latitude   |float   |not null   |
+|longitude   |float   |not null   |
 |host_id   |integer   |not null, indexed, foreign key   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
@@ -32,6 +44,10 @@
 |listing_id   |integer   |not null, foreign key   |
 |guest_id   |integer   |not null, foreign key   |
 |host_id   |integer   |not null, foreign key   |
+|num_guests   |integer   |not null   |
+|total_price   |float   |not null   |
+|start_date   |datetime   |not null   |
+|end_date   |datetime   |not null   |
 |created_at   |datetime   |not null   |
 |updated_at   |datetime   |not null   |
 
